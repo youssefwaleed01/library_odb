@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<persistence xmlns="http://xmlns.jcp.org/xml/ns/persistence"
+             version="2.1">
+
+    <persistence-unit name="library">
+        <provider>com.objectdb.jpa.Provider</provider>
+
+        <class>library.Users</class>
+        <class>library.Book</class>
+        <class>library.Loan</class>
+
+        <properties>
+            <property name="javax.persistence.jdbc.url" value="library.odb"/>
+        </properties>
+    </persistence-unit>
+
+</persistence>
